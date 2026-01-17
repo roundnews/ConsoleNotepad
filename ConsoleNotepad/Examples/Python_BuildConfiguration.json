@@ -1,0 +1,7 @@
+{
+  "Language": "Python",
+  "CompileCommand": "",
+  "RunCommand": "python \"{FILE}\"",
+  "OutputExtension": "",
+  "FileExtensions": [".py"]
+}
